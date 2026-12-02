@@ -1,0 +1,10 @@
+.venv/
+.chroma/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+.tm_state/
+traces/
+.claude/worktrees/
